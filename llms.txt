@@ -1,0 +1,17 @@
+# mc – weby tvořené s AI (Michal Čermák)
+
+> Michal Čermák (14 let) tvoří přehledné weby na míru pro malé firmy a živnostníky v Česku. Weby staví s pomocí AI a každý sám doladí. Nastavuje a spravuje i sociální sítě (Facebook, Instagram, TikTok).
+
+## Balíčky a ceny
+- Jednorázový web: 4 000 Kč jednorázově, bez měsíčních plateb.
+- Firemní web: 4 300 Kč jednorázově + správa sociálních sítí 3 500 Kč měsíčně (16 příspěvků a 4 krátká videa).
+- Web a vytvoření sociálních sítí: 5 000 Kč jednorázově + správa 4 000 Kč měsíčně (minimálně 20 fotek a 5 krátkých videí).
+
+## Jak to probíhá
+- První návrh do 3 dnů, hotový web do 7 dnů.
+- Weby fungují na mobilu i počítači.
+
+## Kontakt
+- E-mail: poptavky@michal-cermak.cz
+- Web: https://michal-cermak.cz/
+- Ukázkový web: https://alescermak79-lab.github.io/kebab/
