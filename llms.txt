@@ -1,6 +1,6 @@
 # mc – weby tvořené s AI (Michal Čermák)
 
-> Michal Čermák (14 let) tvoří přehledné weby na míru pro malé firmy a živnostníky v Česku. Weby staví s pomocí AI a každý sám doladí. Nastavuje a spravuje i sociální sítě (Facebook, Instagram, TikTok).
+> Michal Čermák (14 let) tvoří přehledné weby na míru pro malé firmy a živnostníky. Působí v Úvalech a okolí (Říčany, Praha 9, Čelákovice, Brandýs nad Labem), online pro celé Česko. Weby staví s pomocí AI a každý sám doladí. Nastavuje a spravuje i sociální sítě (Facebook, Instagram, TikTok).
 
 ## Balíčky a ceny
 - Jednorázový web: 4 000 Kč jednorázově, bez měsíčních plateb.
